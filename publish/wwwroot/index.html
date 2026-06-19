@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Calidad y bajos precios</title>
+
+    <link
+        rel="stylesheet"
+        href="styles.css"
+    >
+</head>
+
+<body>
+    <header class="encabezado">
+        <div class="contenido-encabezado">
+            <p class="etiqueta">
+                Calidad y Pruebas de Software
+            </p>
+
+            <h1>
+                Calidad y bajos precios
+            </h1>
+
+            <h2>
+                Las marcas blancas
+            </h2>
+
+            <p>
+                Aplicación web informativa basada en la lectura
+                sobre las marcas blancas, su calidad, clasificación
+                y precio.
+            </p>
+        </div>
+    </header>
+
+    <main>
+        <section class="seccion">
+            <h2>
+                ¿Qué son las marcas blancas?
+            </h2>
+
+            <p>
+                Son productos comercializados por supermercados,
+                hipermercados y tiendas de descuento. Generalmente
+                ofrecen precios menores y pueden ser fabricados por
+                las mismas empresas que producen marcas tradicionales.
+            </p>
+        </section>
+
+        <section class="seccion">
+            <h2>
+                Tipos de marcas blancas
+            </h2>
+
+            <div class="filtros">
+                <button
+                    type="button"
+                    data-filtro="todas"
+                >
+                    Todas
+                </button>
+
+                <button
+                    type="button"
+                    data-filtro="tradicional"
+                >
+                    Tradicional
+                </button>
+
+                <button
+                    type="button"
+                    data-filtro="segunda"
+                >
+                    Segunda generación
+                </button>
+
+                <button
+                    type="button"
+                    data-filtro="privada"
+                >
+                    Marca privada
+                </button>
+            </div>
+
+            <div class="tarjetas">
+                <article
+                    class="tarjeta"
+                    data-categoria="tradicional"
+                >
+                    <h3>
+                        Marca blanca tradicional
+                    </h3>
+
+                    <p>
+                        Utiliza el mismo nombre de la cadena que
+                        comercializa el producto. Sus primeros envases
+                        eran blancos, de donde proviene su denominación.
+                    </p>
+                </article>
+
+                <article
+                    class="tarjeta"
+                    data-categoria="segunda"
+                >
+                    <h3>
+                        Segunda generación
+                    </h3>
+
+                    <p>
+                        Son productos que compiten con las marcas
+                        líderes y continúan identificándose con el
+                        nombre del supermercado o distribuidor.
+                    </p>
+                </article>
+
+                <article
+                    class="tarjeta"
+                    data-categoria="privada"
+                >
+                    <h3>
+                        Marca privada
+                    </h3>
+
+                    <p>
+                        Posee una denominación propia distinta al nombre
+                        de la cadena y se comercializa de manera
+                        exclusiva en determinados establecimientos.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="seccion calculadora">
+            <h2>
+                Calculadora de ahorro
+            </h2>
+
+            <p>
+                Ingresa el precio de una marca tradicional y selecciona
+                el porcentaje de ahorro.
+            </p>
+
+            <form id="formularioAhorro">
+                <label for="precio">
+                    Precio de la marca tradicional
+                </label>
+
+                <input
+                    id="precio"
+                    name="precio"
+                    type="number"
+                    min="0.01"
+                    step="0.01"
+                    placeholder="Ejemplo: 20.00"
+                    required
+                >
+
+                <label for="porcentaje">
+                    Porcentaje de ahorro
+                </label>
+
+                <select
+                    id="porcentaje"
+                    name="porcentaje"
+                >
+                    <option value="22">
+                        22 %
+                    </option>
+
+                    <option value="45">
+                        45 %
+                    </option>
+
+                    <option value="50">
+                        50 %
+                    </option>
+                </select>
+
+                <div class="acciones">
+                    <button type="submit">
+                        Calcular ahorro
+                    </button>
+
+                    <button
+                        type="reset"
+                        class="secundario"
+                    >
+                        Limpiar
+                    </button>
+                </div>
+            </form>
+
+            <div
+                id="resultado"
+                class="resultado"
+                aria-live="polite"
+            >
+                Ingresa un precio para realizar la comparación.
+            </div>
+        </section>
+
+        <section class="seccion">
+            <h2>
+                Datos principales de la lectura
+            </h2>
+
+            <div class="datos">
+                <article>
+                    <strong>
+                        45 %
+                    </strong>
+
+                    <p>
+                        Ahorro mencionado en bebidas y productos
+                        lácteos.
+                    </p>
+                </article>
+
+                <article>
+                    <strong>
+                        50 %
+                    </strong>
+
+                    <p>
+                        Ahorro mencionado en postres preparados.
+                    </p>
+                </article>
+
+                <article>
+                    <strong>
+                        22 %
+                    </strong>
+
+                    <p>
+                        Cuota de mercado señalada para las marcas
+                        blancas en España.
+                    </p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        Proyecto desarrollado con .NET, GitHub y Jenkins.
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

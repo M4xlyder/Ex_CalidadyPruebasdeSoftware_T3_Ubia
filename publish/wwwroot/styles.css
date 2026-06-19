@@ -1,0 +1,160 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #1f2937;
+    background: #f3f4f6;
+}
+
+.encabezado {
+    padding: 60px 10%;
+    color: white;
+    background: linear-gradient(
+        135deg,
+        #172554,
+        #2563eb
+    );
+}
+
+.contenido-encabezado {
+    max-width: 850px;
+}
+
+.encabezado h1 {
+    margin: 8px 0;
+    font-size: 44px;
+}
+
+.encabezado h2 {
+    margin-top: 0;
+    font-weight: normal;
+}
+
+.encabezado p {
+    line-height: 1.7;
+}
+
+.etiqueta {
+    display: inline-block;
+    padding: 8px 15px;
+    border: 1px solid white;
+    border-radius: 20px;
+}
+
+main {
+    width: min(1100px, 90%);
+    margin: 30px auto;
+}
+
+.seccion {
+    margin-bottom: 28px;
+    padding: 28px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.filtros,
+.acciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+button {
+    padding: 11px 18px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    background: #2563eb;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+.secundario {
+    background: #475569;
+}
+
+.tarjetas,
+.datos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.tarjeta,
+.datos article {
+    padding: 20px;
+    border: 1px solid #dbe2ea;
+    border-radius: 10px;
+}
+
+.tarjeta h3 {
+    color: #1d4ed8;
+}
+
+.oculto {
+    display: none;
+}
+
+form {
+    display: grid;
+    max-width: 500px;
+    gap: 12px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #94a3b8;
+    border-radius: 7px;
+    font-size: 16px;
+}
+
+.resultado {
+    margin-top: 20px;
+    padding: 18px;
+    border-left: 5px solid #2563eb;
+    background: #eff6ff;
+    line-height: 1.7;
+}
+
+.resultado-error {
+    border-left-color: #dc2626;
+    color: #991b1b;
+    background: #fef2f2;
+}
+
+.datos strong {
+    display: block;
+    margin-bottom: 8px;
+    color: #1d4ed8;
+    font-size: 34px;
+}
+
+footer {
+    padding: 25px;
+    color: white;
+    background: #172554;
+    text-align: center;
+}
+
+@media (max-width: 750px) {
+    .tarjetas,
+    .datos {
+        grid-template-columns: 1fr;
+    }
+
+    .encabezado h1 {
+        font-size: 32px;
+    }
+}

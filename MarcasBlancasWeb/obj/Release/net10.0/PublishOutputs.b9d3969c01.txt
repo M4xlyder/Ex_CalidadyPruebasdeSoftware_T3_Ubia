@@ -1,0 +1,7 @@
+D:\UPN\Ciclo 9\Calidad y Pruebas de Software\T3\T3 - EXAMEN\Ex_CalidadyPruebasdeSoftware_T3_Ubia\publish\MarcasBlancasWeb.exe
+D:\UPN\Ciclo 9\Calidad y Pruebas de Software\T3\T3 - EXAMEN\Ex_CalidadyPruebasdeSoftware_T3_Ubia\publish\appsettings.Development.json
+D:\UPN\Ciclo 9\Calidad y Pruebas de Software\T3\T3 - EXAMEN\Ex_CalidadyPruebasdeSoftware_T3_Ubia\publish\appsettings.json
+D:\UPN\Ciclo 9\Calidad y Pruebas de Software\T3\T3 - EXAMEN\Ex_CalidadyPruebasdeSoftware_T3_Ubia\publish\MarcasBlancasWeb.dll
+D:\UPN\Ciclo 9\Calidad y Pruebas de Software\T3\T3 - EXAMEN\Ex_CalidadyPruebasdeSoftware_T3_Ubia\publish\MarcasBlancasWeb.deps.json
+D:\UPN\Ciclo 9\Calidad y Pruebas de Software\T3\T3 - EXAMEN\Ex_CalidadyPruebasdeSoftware_T3_Ubia\publish\MarcasBlancasWeb.runtimeconfig.json
+D:\UPN\Ciclo 9\Calidad y Pruebas de Software\T3\T3 - EXAMEN\Ex_CalidadyPruebasdeSoftware_T3_Ubia\publish\MarcasBlancasWeb.pdb

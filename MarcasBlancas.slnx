@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MarcasBlancasWeb.Tests/MarcasBlancasWeb.Tests.csproj" />
+  <Project Path="MarcasBlancasWeb/MarcasBlancasWeb.csproj" />
+</Solution>
